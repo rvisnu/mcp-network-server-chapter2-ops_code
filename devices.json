@@ -1,0 +1,9 @@
+{
+  "ceos1": {
+    "host": "Your device mgmt ip",
+    "port": 2291,
+    "username": "Username",
+    "password": "Password",
+    "asn": "65001"
+  }
+}
